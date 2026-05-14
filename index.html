@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpinionPulse — AI Opinion Tracker & Sentiment Analyzer</title>
+  <meta name="description" content="Track and analyze public opinions with AI-powered sentiment analysis. Compare topics head-to-head, analyze bulk opinions, and track your analysis history." />
+  <meta name="keywords" content="opinion tracker, sentiment analysis, topic comparison, public opinion, AI analyzer" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/index.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="app-header" id="app-header">
+    <div class="header-inner">
+      <div class="logo" onclick="App.switchTab('analyze')">
+        <div class="logo-icon">🧠</div>
+        OpinionPulse
+      </div>
+      <nav class="nav-tabs" id="main-nav">
+        <button class="nav-tab active" data-tab="public" id="nav-public">
+          <span class="tab-icon">🌐</span>Public Opinions
+        </button>
+        <button class="nav-tab" data-tab="analyze" id="nav-analyze">
+          <span class="tab-icon">🔍</span>Analyze
+        </button>
+        <button class="nav-tab" data-tab="versus" id="nav-versus">
+          <span class="tab-icon">⚔️</span>Topic vs Topic
+        </button>
+        <button class="nav-tab" data-tab="bulk" id="nav-bulk">
+          <span class="tab-icon">📊</span>Bulk
+        </button>
+        <button class="nav-tab" data-tab="history" id="nav-history">
+          <span class="tab-icon">📜</span>History
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero-section">
+    <div class="container">
+      <h1 class="animate-fade-in-up">
+        Track Real-Time<br />
+        <span class="gradient-text">Public Opinions</span>
+      </h1>
+      <p class="hero-subtitle animate-fade-in-up delay-2">
+        Search any topic to fetch and analyze real public opinions from across the internet.
+        Compare topics, track sentiment trends, and uncover what people truly think.
+      </p>
+    </div>
+
+    <!-- Floating decorative elements -->
+    <div style="position:absolute;top:20%;left:10%;font-size:32px;opacity:0.15;animation:float 8s ease-in-out infinite;">💬</div>
+    <div style="position:absolute;top:30%;right:12%;font-size:28px;opacity:0.12;animation:float 6s ease-in-out infinite 1s;">📊</div>
+    <div style="position:absolute;bottom:20%;left:20%;font-size:24px;opacity:0.1;animation:float 7s ease-in-out infinite 2s;">🧠</div>
+    <div style="position:absolute;bottom:30%;right:18%;font-size:26px;opacity:0.12;animation:float 9s ease-in-out infinite 0.5s;">⚡</div>
+  </section>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main id="app-main">
+    <div class="tab-content active" id="tab-public"></div>
+    <div class="tab-content" id="tab-analyze"></div>
+    <div class="tab-content" id="tab-versus"></div>
+    <div class="tab-content" id="tab-bulk"></div>
+    <div class="tab-content" id="tab-history"></div>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer style="text-align:center;padding:var(--space-2xl) var(--space-lg);border-top:1px solid var(--border-subtle);margin-top:var(--space-2xl);">
+    <p style="font-size:var(--text-sm);color:var(--text-muted);">
+      🧠 OpinionPulse — AI-Powered Opinion Tracker & Sentiment Analyzer
+    </p>
+    <p style="font-size:var(--text-xs);color:var(--text-muted);margin-top:var(--space-sm);opacity:0.6;">
+      Sentiment analysis runs entirely in your browser. No data is sent to any server.
+    </p>
+  </footer>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script src="js/sentiment.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/public.js"></script>
+  <script src="js/tracker.js"></script>
+  <script src="js/versus.js"></script>
+  <script src="js/bulk.js"></script>
+  <script src="js/history.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
